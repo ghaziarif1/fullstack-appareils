@@ -1,0 +1,14 @@
+<li class="list-group-item" [ngClass]="appareilStatus === 'Allumé' ? 'list-group-item-success' : 'list-group-item-danger'">
+  <div class="d-flex justify-content-between align-items-center">
+    <div>
+      <h6>{{ appareilName }} - {{ getStatus() }}</h6>
+      <input type="text" [(ngModel)]="appareilName" class="form-control form-control-sm" />
+    </div>
+    <div>
+      <button class="btn btn-sm btn-primary me-2" (click)="onSwitch(appareilStatus)">
+        {{ appareilStatus === 'Allumé' ? 'Eteindre' : 'Allumer' }}
+      </button>
+      <a routerLink="/appareil-detail/{{ appareilIndex }}" class="btn btn-sm btn-info">Détail</a>
+    </div>
+  </div>
+</li>

@@ -1,0 +1,18 @@
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-md-6 offset-md-3">
+      <div class="card" *ngIf="appareil">
+        <div class="card-header">
+          <h5>Détail de l'Appareil</h5>
+        </div>
+        <div class="card-body">
+          <p><strong>Nom:</strong> {{ appareil.name }}</p>
+          <p><strong>Statut:</strong> {{ appareil.status }}</p>
+        </div>
+        <div class="card-footer">
+          <a routerLink="/appareils" class="btn btn-primary">Retour</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
